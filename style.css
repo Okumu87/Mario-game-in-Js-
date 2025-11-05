@@ -1,0 +1,154 @@
+body{
+    margin: 0;
+    padding: 0;
+    background:linear-gradient(to bottom,#5c94fc , #87cee8);
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+.game-container{
+   background: #fff;
+   border: 3px solid #000;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 8px #000;
+}
+
+.ui{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    min-width: 800px;
+}
+
+#game-area{
+    width: 800px;
+    height: 400px;
+    background: linear-gradient(to bottom,#5c94fc 80%, #228b22 80%, #228b22 100% );
+    border: 2px solid #333;
+    overflow : hidden;
+}
+
+
+#mario{
+  width: 20px;
+  height: 20px;
+  background: url(./images/mario.webp);  
+  z-index: 100;
+  position: absolute;
+}
+
+#mario.big{
+    width: 40px;
+    height: 40px;
+    background-image: url(./images/mario.webp);
+}
+
+.platform{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+
+.platform.ground{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+.platform.blue{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+.enemy{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+.enemy.purple{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+.coin{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp); 
+    animation: coinSpin 1s linear infinite;
+}
+
+@keyframes coinSpin {
+    0% { transform: rotateY(0deg);}
+    100% { transform: rotateY(360deg);}
+}
+
+.surprise-block{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp); 
+ 
+}
+.surprise-block.hit{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp); 
+ 
+}
+
+.pipe{
+    width: 40px;
+    height: 40px;
+    background-image: url(./images/mario.webp);  
+}
+
+.pipe-top{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+.pipe-bottom{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+.pipe-bottom-right{
+    width: 20px;
+    height: 20px;
+    background-image: url(./images/mario.webp);  
+}
+
+.controls{
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+#game-over{
+   position: absolute;
+    top: 45%; 
+    border: 3px solid #fff;
+    background: rgba(0, 0, 0, 0.9);
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+    z-index: 1000;
+}
+
+#restart-button{
+   background-color: #ff6b6b;
+    color: #fff;
+    border: none;
+    border-radius:5px;
+    font-size: 15px;
+    margin: 10px;   
+}
+
+#restart-button:hover{
+    background-color: #ff5252;
+    cursor: pointer;
+}
